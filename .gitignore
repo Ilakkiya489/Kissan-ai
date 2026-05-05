@@ -1,0 +1,14 @@
+
+
+
+
+
+*.csv
+*.pkl
+*.keras
+.ipynb_checkpoints/
+.jupyter/
+*.pdf
+*.pptx
+*.zip
+*.swp
